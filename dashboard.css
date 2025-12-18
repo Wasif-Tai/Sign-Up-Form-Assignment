@@ -1,0 +1,235 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap"); /* Css Starts Here */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter Tight", sans-serif;
+}
+
+  /* Body's Max Width Initialize */
+  body {
+    max-width: 1440px;
+  }
+
+  /* Header Starts Here */
+  .navbar {
+    width: 100%;
+    position: fixed;
+    z-index: 1000;
+  }
+  .Header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 200px;
+    background-color: #77429a;
+    margin: 12px 10px 0px 10px;
+    padding: 10px 0px;
+  }
+  .header-txt {
+    font-size: 14px;
+    color: #ffffff;
+  }
+  .header-discord {
+    width: 14px;
+    margin-bottom: -4px;
+    height: 16px;
+  }
+  .header-discord img {
+    margin: 0px 4px -2px 4px;
+  }
+  /* Header End */
+  /* Navbar Items Starts Here */
+  .nav-logo img {
+    width: 150px;
+  }
+
+  .navbar-items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 18px 120px;
+  }
+
+  .nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin-right: -56px;
+  }
+
+  .nav-links > a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: #6f7288;
+  }
+
+  .nav-links > a:hover {
+    color: #000000;
+    font-weight: 500;
+    transition: color 3ms linear, font-weight 3ms linear;
+  }
+
+  .nav-btns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .Book-a-demo-btn {
+    padding: 15px 26px;
+    background-color: #77429a;
+    border-radius: 200px;
+    color: #ffffff;
+  }
+
+  .Book-a-demo-btn p {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .Book-a-demo-btn:hover {
+    background-color: #451e5f;
+    transition: background-color 200ms linear;
+    cursor: pointer;
+  }
+
+  .Login-btn {
+    padding: 12px 26px;
+    border: #77429a solid 2px;
+    border-radius: 200px;
+    color: #77429a;
+  }
+
+  .Login-btn p {
+    font-size: 16px;
+    font-weight: 500;
+  }
+  /* Navbar Ends Here */
+  /* Hero Section Starts Here */
+  /* Grid Pattern */
+  .grid-bg {
+    position: relative;
+    width: 100%;
+    margin-top: -120px;
+    background: linear-gradient(to bottom, #77429a3a 0%, #ffffff 50%);
+    .grid-bg img {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin-top: 0;
+      position: relative;
+      z-index: 1;
+    }
+    margin: 0;
+    position: relative;
+    z-index: 1;
+  }
+
+  .grid-bg img {
+    width: 100%;
+    margin-top: -120px;
+    z-index: -1;
+  }
+
+  .hero-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: -440px;
+  }
+
+  .new-update {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 15px;
+    background-color: #ebd1fd;
+    border-radius: 200px;
+    width: fit-content;
+    height: fit-content;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .new-update img {
+    display: inline;
+    width: 21px;
+    height: auto;
+  }
+
+  .new-update > div:first-child {
+    width: fit-content;
+    height: fit-content;
+    margin-bottom: -9px;
+  }
+
+  .new-update p {
+    display: flex;
+    font-size: 14px;
+    color: #161c52;
+  }
+
+  .hero-heading {
+    max-width: 960px;
+    color: #161c52;
+  }
+
+  .hero-heading h1 {
+    font-size: 64px;
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 1%;
+    line-height: 120%;
+    margin-bottom: 14px;
+  }
+
+  .instrument-italic-font {
+    font-family: "Instrument Serif", serif;
+    font-style: italic;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #77429a;
+  }
+
+  .hero-supporting-txt {
+    max-width: 540px;
+    color: #484a61;
+    margin-bottom: 34px;
+  }
+
+  .hero-supporting-txt p {
+    text-align: center;
+    line-height: 24px;
+    font-weight: 400;
+  }
+
+  .fifteen-day-btn {
+    align-items: center;
+    padding: 18px 32px;
+    background-color: #77429a;
+    color: #ffffff;
+    border-radius: 200px;
+    max-width: fit-content;
+    margin-bottom: 100px;
+  }
+
+  .twelve-hundred-clients {
+    width: 250px;
+    height: 90px;
+    margin-bottom: -52px;
+    margin-left: -10px;
+    background-color: none;
+  }
+
+  .btn-and-clients {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+  }
